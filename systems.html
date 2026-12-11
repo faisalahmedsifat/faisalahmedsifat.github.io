@@ -1,256 +1,231 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Systems | Faisal Ahmed Sifat</title>
-  <meta
-    name="description"
-    content="Projects by Faisal Ahmed Sifat — Tensorify workflow compiler, distributed execution engine, @xyph3r open-source infrastructure, and side experiments."
-  />
+  <title>Systems &amp; Products | Faisal Ahmed Sifat</title>
+  <meta name="description" content="Production systems built by Faisal Ahmed Sifat: Flexx.dev (MCP agent infrastructure, Official MCP Registry), Tensorify.io (visual backend compiler, 103 plugins), and open-source developer tools." />
   <link rel="canonical" href="https://faisalahmedsifat.github.io/systems.html" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Faisal Ahmed Sifat" />
-  <meta property="og:title" content="Systems | Faisal Ahmed Sifat" />
-  <meta
-    property="og:description"
-    content="Projects by Faisal Ahmed Sifat — workflow compilers, distributed execution, open-source infrastructure primitives, and infrastructure experiments."
-  />
   <meta property="og:url" content="https://faisalahmedsifat.github.io/systems.html" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Systems | Faisal Ahmed Sifat" />
-  <meta
-    name="twitter:description"
-    content="Projects by Faisal Ahmed Sifat — workflow compilers, distributed execution, open-source infrastructure primitives, and infrastructure experiments."
-  />
+  <meta property="og:title" content="Systems &amp; Products | Faisal Ahmed Sifat" />
+  <meta property="og:description" content="Architecture deep dives on Flexx.dev, Tensorify.io, and open-source developer tooling in Go, TypeScript, C++, and Python." />
+  <meta property="og:image" content="https://faisalahmedsifat.github.io/public/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://faisalahmedsifat.github.io/public/og.png" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Cormorant+Garamond:wght@300;400;600&family=DM+Sans:wght@400;500;700&display=swap"
-    rel="stylesheet"
-  />
-  <link rel="stylesheet" href="./style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Flexx.dev",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Linux, macOS, Windows",
+        "url": "https://flexx.dev",
+        "softwareVersion": "0.18.0",
+        "description": "Remote MCP agent infrastructure with machine relay, Globally Persisted Graph Memory, immutable Versioned Artifacts, portable skills, and external MCP connectors.",
+        "author": {
+          "@type": "Person",
+          "name": "Faisal Ahmed Sifat",
+          "url": "https://faisalahmedsifat.github.io/"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Tensorify.io",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Web",
+        "url": "https://tensorify.io",
+        "description": "Visual workflow automation platform and AI backend compiler generating Python services, distributed Redis/BullMQ execution, k3s/gVisor sandboxes, MCP servers, and 103 first-party plugins.",
+        "author": {
+          "@type": "Person",
+          "name": "Faisal Ahmed Sifat",
+          "url": "https://faisalahmedsifat.github.io/"
+        }
+      }
+    ]
+  }
+  </script>
 </head>
-<body class="page-shell">
-  <div class="pointer-events-none fixed inset-x-0 top-0 z-40 h-px bg-cyan-300/70 shadow-[0_0_18px_rgba(34,211,238,0.55)]"></div>
-
-  <header class="site-header">
-    <div class="shell flex items-center justify-between gap-3 py-4">
-      <a href="./index.html" class="font-serif text-2xl font-semibold tracking-tight text-white">FAS.</a>
-
-      <nav class="hidden items-center gap-6 md:flex">
-        <a class="nav-link" href="./index.html">Home</a>
-        <a class="nav-link" href="./research.html">Research</a>
-        <a class="nav-link nav-link-current" href="./systems.html" aria-current="page">Systems</a>
-        <a class="nav-link" href="./contact.html">CV / Contact</a>
+<body class="bg-paper text-ink antialiased selection:bg-blue-100 selection:text-ink">
+  <header class="sticky top-0 z-40 border-b border-border bg-paper/95 backdrop-blur">
+    <div class="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
+      <a href="/" class="font-display text-base font-bold tracking-tight text-ink hover:text-accent">Faisal Ahmed Sifat</a>
+      <nav aria-label="Primary" class="hidden items-center gap-7 text-sm font-medium text-ink-muted md:flex">
+        <a href="/research.html" class="hover:text-ink">Research</a>
+        <a href="/systems.html" class="font-semibold text-ink">Systems</a>
+        <a href="/writing.html" class="hover:text-ink">Writing</a>
+        <a href="/contact.html" class="hover:text-ink">Contact &amp; CV</a>
+        <a href="/public/faisal-ahmed-sifat-swe-cv.pdf" target="_blank" rel="noopener" class="rounded border border-ink bg-ink px-3.5 py-1.5 text-xs font-medium text-white hover:bg-slate-800">
+          SWE CV
+        </a>
       </nav>
-
-      <div class="hidden md:block">
-        <a class="button-secondary" href="./contact.html">Contact</a>
+      <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation" aria-expanded="false" class="rounded border border-border-strong px-2.5 py-1.5 font-mono text-xs text-ink md:hidden">Menu</button>
+    </div>
+    <div id="mobile-menu" class="hidden border-t border-border bg-surface px-6 py-4 md:hidden">
+      <div class="flex flex-col gap-3 text-sm font-medium text-ink-muted">
+        <a href="/" class="hover:text-ink">Home</a>
+        <a href="/research.html" class="hover:text-ink">Research</a>
+        <a href="/systems.html" class="font-semibold text-ink">Systems</a>
+        <a href="/writing.html" class="hover:text-ink">Writing</a>
+        <a href="/contact.html" class="hover:text-ink">Contact &amp; CV</a>
       </div>
-
-      <details class="mobile-nav md:hidden" data-mobile-nav>
-        <summary class="button-secondary cursor-pointer list-none">Menu</summary>
-        <nav class="mobile-nav-panel panel">
-          <a class="nav-link" href="./index.html">Home</a>
-          <a class="nav-link" href="./research.html">Research</a>
-          <a class="nav-link nav-link-current" href="./systems.html" aria-current="page">Systems</a>
-          <a class="nav-link" href="./contact.html">CV / Contact</a>
-          <a class="button-secondary justify-center" href="./contact.html">Contact</a>
-        </nav>
-      </details>
     </div>
   </header>
 
-  <main>
-    <section class="page-hero">
-      <div class="shell grid gap-8 lg:grid-cols-[minmax(0,1.2fr)_minmax(18rem,0.8fr)] lg:items-end">
-        <div class="space-y-5">
-          <p class="eyebrow reveal" data-reveal>Projects</p>
-          <h1 class="section-title reveal" data-reveal>Systems and <span>infrastructure</span></h1>
-          <p class="body-copy max-w-3xl reveal delay-1" data-reveal>
-            The production systems, open-source tools, and side projects I've built — workflow engines,
-            execution sandboxes, reliability primitives, and infrastructure experiments.
+  <main class="mx-auto max-w-5xl px-6 py-14">
+    <section class="border-b border-border pb-10">
+      <p class="font-mono text-xs uppercase tracking-wider text-accent">Systems &amp; Products</p>
+      <h1 class="mt-2 font-display text-3xl font-bold text-ink md:text-4xl">Flagship Products &amp; Open-Source Engineering</h1>
+      <p class="mt-4 max-w-3xl text-base text-ink-muted">
+        Production developer tools, distributed backends, and AI agent infrastructure built from scratch. Clear ownership scope: Flexx.dev is 100% solo-built; Tensorify.io is co-founded.
+      </p>
+    </section>
+
+    <!-- Flagship 1: Flexx.dev -->
+    <section id="flexx" class="border-b border-border py-12">
+      <div class="grid gap-8 md:grid-cols-12 md:items-start">
+        <div class="md:col-span-6">
+          <div class="flex items-center gap-3">
+            <h2 class="font-display text-2xl font-bold text-ink">Flexx.dev</h2>
+            <span class="rounded bg-accent-soft px-2.5 py-0.5 font-mono text-xs font-medium text-accent">Solo-built</span>
+          </div>
+          <p class="mt-3 text-sm leading-relaxed text-ink-muted">
+            Remote MCP agent infrastructure connecting AI clients (Gemini, Claude, ChatGPT, Cursor) to your live local machine and cloud workspace through a single authenticated MCP endpoint.
           </p>
-        </div>
-
-        <aside class="panel terminal-frame reveal delay-1 p-5 sm:p-6" data-reveal>
-          <div class="terminal-topbar">
-            <span class="status-dot"></span>
-            <span class="status-dot"></span>
-            <span class="status-dot"></span>
-            <p class="ml-auto font-mono text-[0.62rem] uppercase tracking-[0.22em] text-slate-500">Stack</p>
+          <ul class="mt-5 space-y-2.5 text-sm text-ink-muted">
+            <li><strong class="text-ink">Official MCP Registry:</strong> Published as <code>dev.flexx/flexx</code> (v1.0.1) serving streamable MCP at <code>relay.flexx.dev/v1/mcp</code>.</li>
+            <li><strong class="text-ink">Desktop &amp; CLI (v0.18.0):</strong> Single Go daemon binary paired with a Next.js/TypeScript web dashboard, remote file/shell relay, background process manager, and instant HTTPS port tunnels.</li>
+            <li><strong class="text-ink">Graph Memory &amp; Artifacts:</strong> Owner-scoped knowledge graph with semantic + lexical recall, plus immutable Versioned Artifacts backed by Drizzle/Postgres and Cloudflare R2 with format-aware progressive reads.</li>
+            <li><strong class="text-ink">Portable Skills &amp; Connectors:</strong> Cross-client skill sync and unified OAuth proxy for external MCP servers (GitHub, Linear, Notion).</li>
+          </ul>
+          <div class="mt-6 flex flex-wrap items-center gap-3">
+            <a href="https://flexx.dev/?utm_source=portfolio&amp;utm_medium=referral&amp;utm_campaign=faisalahmedsifat" target="_blank" rel="noopener" class="rounded bg-ink px-4 py-2 text-sm font-medium text-white hover:bg-slate-800">
+              Visit Flexx.dev
+            </a>
+            <a href="/contact.html" class="rounded border border-border-strong bg-surface px-4 py-2 text-sm font-medium text-ink hover:border-ink">
+              Investor / Founder inquiry
+            </a>
           </div>
-          <div class="mt-5 space-y-4 text-sm leading-7 text-slate-300">
-            <p>Python, Go, TypeScript</p>
-            <p>Redis, PostgreSQL, Docker, Kubernetes</p>
-            <p>Event-driven architecture, BullMQ</p>
+        </div>
+        <div class="md:col-span-6">
+          <div class="overflow-hidden rounded-lg border border-border bg-slate-950">
+            <img src="/public/images/flexx-preview.png" alt="Flexx.dev live web interface" width="1200" height="750" class="w-full object-cover" />
           </div>
-        </aside>
-      </div>
-    </section>
-
-    <section class="section-block">
-      <div class="shell">
-        <div class="max-w-3xl space-y-4 reveal" data-reveal>
-          <p class="eyebrow">Core Case Studies</p>
-          <h2 class="section-title">Selected <span>systems work</span></h2>
-        </div>
-
-        <div class="mt-10 grid gap-5">
-          <article class="panel case-study reveal p-6 md:p-7" data-reveal>
-            <div class="case-study-split">
-              <div>
-                <p class="meta-label">Tensorify</p>
-                <h3 class="mt-4 font-serif text-4xl text-white">Visual backend builder for APIs, AI agents, and automations</h3>
-              </div>
-              <div class="case-study-copy">
-                <p class="case-study-label">Problem</p>
-                <p>Developers building API backends, AI agents, and automations waste time on boilerplate code and fragmented toolchains. Existing solutions either lock you in or require heavy DevOps.</p>
-                <p class="case-study-label">What I built</p>
-                <p>A visual canvas that compiles drag-and-drop workflows into real Python. 100+ plugins across triggers, AI, logic, and integrations, including Gmail, Google Drive, and Sheets. Node-by-node visual debugging — inspect variables at any step in the browser.</p>
-                <p class="case-study-label">Key features</p>
-                <p>AI Agent builder (ReAct + tool calling + streaming), OpenAI-compatible endpoints, MCP platform and trigger servers, CLI runner with zero inbound ports, real-time collaboration, Stripe billing.</p>
-              </div>
-            </div>
-            <div class="mt-6 flex flex-wrap gap-3">
-              <span class="stack-pill">Python</span>
-              <span class="stack-pill">TypeScript</span>
-              <span class="stack-pill">React</span>
-              <span class="stack-pill">k3s</span>
-              <span class="stack-pill">gVisor</span>
-              <span class="stack-pill">MCP</span>
-              <a class="chip-link" href="https://tensorify.io" target="_blank" rel="noreferrer">Live</a>
-            </div>
-          </article>
-
-          <article class="panel case-study reveal delay-1 p-6 md:p-7" data-reveal>
-            <div class="case-study-split">
-              <div>
-                <p class="meta-label">Workflow Engine</p>
-                <h3 class="mt-4 font-serif text-4xl text-white">Fault-tolerant execution and coordination layer</h3>
-              </div>
-              <div class="case-study-copy">
-                <p class="case-study-label">Problem</p>
-                <p>AI workloads need durable scheduling, worker coordination, and failure-aware execution when jobs span multiple nodes and tenants.</p>
-                <p class="case-study-label">What I built</p>
-                <p>A distributed execution engine using Redis Streams, BullMQ, and Kubernetes to coordinate parallel tasks and isolated workload runs.</p>
-                <p class="case-study-label">How it works</p>
-                <p>Event-driven coordination with clear service boundaries — dispatch, execution, and recovery paths evolve independently.</p>
-              </div>
-            </div>
-            <div class="mt-6 flex flex-wrap gap-3">
-              <span class="stack-pill">Redis Streams</span>
-              <span class="stack-pill">BullMQ</span>
-              <span class="stack-pill">Kubernetes</span>
-              <span class="stack-pill">Event-Driven</span>
-            </div>
-          </article>
-
-          <article class="panel case-study reveal delay-2 p-6 md:p-7" data-reveal>
-            <div class="case-study-split">
-              <div>
-                <p class="meta-label">@xyph3r OSS Suite</p>
-                <h3 class="mt-4 font-serif text-4xl text-white">Infrastructure-oriented open-source primitives</h3>
-              </div>
-              <div class="case-study-copy">
-                <p class="case-study-label">Problem</p>
-                <p>Node.js teams keep rebuilding the same reliability primitives — rate limiters, circuit breakers, idempotency layers — from scratch every time.</p>
-                <p class="case-study-label">What I built</p>
-                <p>An open-source suite of composable infrastructure primitives: environment management, database backups, rate limiting, circuit breaking, and idempotency.</p>
-                <p class="case-study-label">How it works</p>
-                <p>Each package is a standalone, reusable pattern with a clean API. Designed to compose into larger systems rather than being one-off utilities.</p>
-              </div>
-            </div>
-            <div class="mt-6 flex flex-wrap gap-3">
-              <span class="stack-pill">TypeScript</span>
-              <span class="stack-pill">Node.js</span>
-              <span class="stack-pill">Open Source</span>
-              <a class="chip-link" href="https://github.com/faisalahmedsifat" target="_blank" rel="noreferrer">GitHub</a>
-            </div>
-          </article>
+          <p class="mt-2 font-mono text-xs text-ink-subtle">Stack: Go · TypeScript · Next.js · Drizzle ORM · PostgreSQL · Cloudflare R2 · OAuth 2.1 · MCP</p>
         </div>
       </div>
     </section>
 
-    <section class="section-block border-y border-slate-900/80 bg-slate-950/60">
-      <div class="shell">
-        <div class="max-w-3xl space-y-4 reveal" data-reveal>
-          <p class="eyebrow">Side Projects</p>
-          <h2 class="section-title">Explorations and <span>experiments</span></h2>
+    <!-- Flagship 2: Tensorify.io -->
+    <section id="tensorify" class="border-b border-border py-12">
+      <div class="grid gap-8 md:grid-cols-12 md:items-start">
+        <div class="md:col-span-6">
+          <div class="flex items-center gap-3">
+            <h2 class="font-display text-2xl font-bold text-ink">Tensorify.io</h2>
+            <span class="rounded border border-border px-2.5 py-0.5 font-mono text-xs font-medium text-ink-muted">Co-founded</span>
+          </div>
+          <p class="mt-3 text-sm leading-relaxed text-ink-muted">
+            Visual workflow automation platform and AI backend compiler that lets teams design APIs, agent pipelines, and MCP servers visually and compile them to production Python code.
+          </p>
+          <ul class="mt-5 space-y-2.5 text-sm text-ink-muted">
+            <li><strong class="text-ink">103 First-Party Plugins:</strong> Verified plugin inventory covering LLM providers, vector stores, databases, webhooks, and custom logic nodes.</li>
+            <li><strong class="text-ink">Event-Driven Runtime:</strong> Separated synchronous correctness writes from BullMQ command workers and Redis Streams event logs, cutting request latency from ~1.5s to ~600ms.</li>
+            <li><strong class="text-ink">Isolated Sandboxing:</strong> Multi-tenant execution orchestrated on k3s with gVisor (<code>runsc</code>) isolation for untrusted user workflows.</li>
+          </ul>
+          <div class="mt-6 flex flex-wrap items-center gap-3">
+            <a href="https://tensorify.io/?utm_source=portfolio&amp;utm_medium=referral&amp;utm_campaign=faisalahmedsifat" target="_blank" rel="noopener" class="rounded bg-ink px-4 py-2 text-sm font-medium text-white hover:bg-slate-800">
+              Visit Tensorify.io
+            </a>
+            <a href="/writing.html" class="rounded border border-border-strong bg-surface px-4 py-2 text-sm font-medium text-accent hover:border-accent">
+              Read Commands vs Events essay
+            </a>
+          </div>
         </div>
-        <div class="mt-10 grid gap-5 lg:grid-cols-2">
-          <article class="panel lab-card reveal p-6 md:p-7" data-reveal>
-            <p class="meta-label">Infrastructure</p>
-            <h3 class="mt-4 font-serif text-4xl text-white">Flexx.dev</h3>
-            <p class="mt-4 text-sm leading-7 text-slate-300">
-              GPU-accelerated cloud development environment platform. Provision sandboxed Jupyter/VS Code kernels on demand — per-second GPU billing, suspend-to-zero, real-time file sync. Bun + Go + k3s + gVisor.
-            </p>
-          </article>
-          <article class="panel lab-card reveal delay-1 p-6 md:p-7" data-reveal>
-            <p class="meta-label">AI Agents</p>
-            <h3 class="mt-4 font-serif text-4xl text-white">Reactor</h3>
-            <p class="mt-4 text-sm leading-7 text-slate-300">
-              LangGraph-based ReAct agent with file, shell, web, and API tools. Exploring tool-using autonomous workflows and multi-agent coordination.
-            </p>
-            <a class="chip-link mt-5" href="https://github.com/faisalahmedsifat/reactor" target="_blank" rel="noreferrer">GitHub</a>
-          </article>
-          <article class="panel lab-card reveal delay-2 p-6 md:p-7" data-reveal>
-            <p class="meta-label">AI + Quantum</p>
-            <h3 class="mt-4 font-serif text-4xl text-white">catstate.dev</h3>
-            <p class="mt-4 text-sm leading-7 text-slate-300">
-              Multi-tenant quantum notebook platform. Browser-based editor with gVisor-isolated Python/Qiskit execution, real-time output streaming, and AI assistance.
-            </p>
-            <a class="chip-link mt-5" href="https://catstate.dev" target="_blank" rel="noreferrer">Live</a>
-          </article>
-          <article class="panel lab-card reveal delay-3 p-6 md:p-7" data-reveal>
-            <p class="meta-label">Voice AI</p>
-            <h3 class="mt-4 font-serif text-4xl text-white">Dictator</h3>
-            <p class="mt-4 text-sm leading-7 text-slate-300">
-              Privacy-first local voice assistant for Linux. "Hey Jarvis" wake word, fully offline (Whisper + Qwen 2.5 + openwakeword).
-            </p>
-            <a class="chip-link mt-5" href="https://github.com/faisalahmedsifat/dictator" target="_blank" rel="noreferrer">GitHub</a>
-          </article>
-          <article class="panel lab-card reveal p-6 md:p-7" data-reveal>
-            <p class="meta-label">Open Source</p>
-            <h3 class="mt-4 font-serif text-4xl text-white">Faultline</h3>
-            <p class="mt-4 text-sm leading-7 text-slate-300">
-              Self-hosted error tracking. Lightweight Sentry alternative, MIT licensed.
-            </p>
-            <a class="chip-link mt-5" href="https://github.com/faisalahmedsifat/faultline" target="_blank" rel="noreferrer">GitHub</a>
-          </article>
-          <article class="panel lab-card reveal delay-1 p-6 md:p-7" data-reveal>
-            <p class="meta-label">Open Source</p>
-            <h3 class="mt-4 font-serif text-4xl text-white">nodebind11</h3>
-            <p class="mt-4 text-sm leading-7 text-slate-300">
-              Header-only C++17 library for Node.js native addons. pybind11-style API on N-API.
-            </p>
-            <a class="chip-link mt-5" href="https://github.com/faisalahmedsifat/nodebind11" target="_blank" rel="noreferrer">GitHub</a>
-          </article>
+        <div class="md:col-span-6">
+          <div class="overflow-hidden rounded-lg border border-border bg-slate-950">
+            <img src="/public/images/tensorify-preview.png" alt="Tensorify.io live web interface" width="1200" height="750" class="w-full object-cover" />
+          </div>
+          <p class="mt-2 font-mono text-xs text-ink-subtle">Stack: TypeScript · Python · FastAPI · Node.js · Redis · BullMQ · k3s · gVisor · MCP</p>
         </div>
       </div>
     </section>
 
-    <section class="section-block">
-      <div class="shell flex flex-col items-center gap-6 text-center reveal" data-reveal>
-        <p class="body-copy max-w-2xl">
-          Interested in the code? Most of my work is on GitHub. For collaboration or hiring conversations, reach out directly.
-        </p>
-        <div class="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
-          <a class="button-primary" href="https://github.com/faisalahmedsifat" target="_blank" rel="noreferrer">GitHub</a>
-          <a class="button-secondary" href="./contact.html">Get in Touch</a>
-        </div>
+    <!-- Open Source Grid -->
+    <section class="py-12">
+      <p class="font-mono text-xs uppercase tracking-wider text-accent">Open Source</p>
+      <h2 class="mt-1 font-display text-2xl font-semibold text-ink">Developer Tools &amp; Libraries</h2>
+      <div class="mt-6 grid gap-5 md:grid-cols-2">
+        <article class="rounded-lg border border-border bg-surface p-5">
+          <div class="flex items-center justify-between">
+            <h3 class="font-mono text-base font-semibold text-ink">segment-3d</h3>
+            <span class="font-mono text-xs text-ink-subtle">Python · VTK · SAM</span>
+          </div>
+          <p class="mt-2 text-sm text-ink-muted">Interactive 3D dental mesh segmentation via multi-view SAM masks and KD-tree raycasting to STL export.</p>
+          <a href="https://github.com/faisalahmedsifat/segment-3d" target="_blank" rel="noopener" class="mt-4 inline-block font-mono text-xs text-accent hover:underline">github.com/faisalahmedsifat/segment-3d &rarr;</a>
+        </article>
+
+        <article class="rounded-lg border border-border bg-surface p-5">
+          <div class="flex items-center justify-between">
+            <h3 class="font-mono text-base font-semibold text-ink">nodebind11</h3>
+            <span class="font-mono text-xs text-ink-subtle">C++ · Node-API</span>
+          </div>
+          <p class="mt-2 text-sm text-ink-muted">Clean C++ native addon binding helpers for Node.js, reducing boilerplate when exposing native algorithms to JavaScript.</p>
+          <a href="https://github.com/faisalahmedsifat/nodebind11" target="_blank" rel="noopener" class="mt-4 inline-block font-mono text-xs text-accent hover:underline">github.com/faisalahmedsifat/nodebind11 &rarr;</a>
+        </article>
+
+        <article class="rounded-lg border border-border bg-surface p-5">
+          <div class="flex items-center justify-between">
+            <h3 class="font-mono text-base font-semibold text-ink">faultline &amp; reactor</h3>
+            <span class="font-mono text-xs text-ink-subtle">Distributed Systems</span>
+          </div>
+          <p class="mt-2 text-sm text-ink-muted">Lightweight fault-injection and reactive event-loop tooling exploring backend resilience and predictable concurrency.</p>
+          <div class="mt-4 flex gap-4 font-mono text-xs">
+            <a href="https://github.com/faisalahmedsifat/faultline" target="_blank" rel="noopener" class="text-accent hover:underline">faultline &rarr;</a>
+            <a href="https://github.com/faisalahmedsifat/reactor" target="_blank" rel="noopener" class="text-accent hover:underline">reactor &rarr;</a>
+          </div>
+        </article>
+
+        <article class="rounded-lg border border-border bg-surface p-5">
+          <div class="flex items-center justify-between">
+            <h3 class="font-mono text-base font-semibold text-ink">envman &amp; dictator</h3>
+            <span class="font-mono text-xs text-ink-subtle">CLI · TypeScript / Go</span>
+          </div>
+          <p class="mt-2 text-sm text-ink-muted">MIT-licensed CLI utilities for environment variable management and voice-to-text developer productivity.</p>
+          <div class="mt-4 flex gap-4 font-mono text-xs">
+            <a href="https://github.com/faisalahmedsifat/envman" target="_blank" rel="noopener" class="text-accent hover:underline">envman &rarr;</a>
+            <a href="https://github.com/faisalahmedsifat/dictator" target="_blank" rel="noopener" class="text-accent hover:underline">dictator &rarr;</a>
+          </div>
+        </article>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="shell flex flex-col gap-2 text-xs uppercase tracking-[0.16em] text-slate-500 sm:flex-row sm:items-center sm:justify-between">
-      <p>&copy; 2026 Faisal Ahmed Sifat</p>
-      <p>Static HTML · Tailwind CLI</p>
+  <footer class="border-t border-border bg-surface">
+    <div class="mx-auto flex max-w-5xl flex-col justify-between gap-4 px-6 py-8 text-xs text-ink-subtle md:flex-row md:items-center">
+      <p>&copy; 2026 Faisal Ahmed Sifat · Dhaka, Bangladesh</p>
+      <div class="flex flex-wrap items-center gap-5 font-mono">
+        <a href="mailto:faisalahmed531@gmail.com" class="hover:text-ink">Email</a>
+        <a href="https://github.com/faisalahmedsifat" target="_blank" rel="noopener" class="hover:text-ink">GitHub</a>
+        <a href="https://linkedin.com/in/faisalahmedsifat" target="_blank" rel="noopener" class="hover:text-ink">LinkedIn</a>
+        <a href="https://scholar.google.com/citations?user=P10g-OQAAAAJ&amp;hl=en" target="_blank" rel="noopener" class="hover:text-ink">Scholar</a>
+        <a href="https://orcid.org/0009-0003-8196-9103" target="_blank" rel="noopener" class="hover:text-ink">ORCID</a>
+        <a href="https://x.com/xyph3r__" target="_blank" rel="noopener" class="hover:text-ink">X</a>
+        <a href="/llms.txt" class="hover:text-ink">llms.txt</a>
+      </div>
     </div>
   </footer>
 
-  <script src="./app.js"></script>
+  <script src="/app.js" defer></script>
 </body>
 </html>

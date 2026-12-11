@@ -1,221 +1,254 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Research | Faisal Ahmed Sifat</title>
-  <meta
-    name="description"
-    content="Research publications and academic work by Faisal Ahmed Sifat — 3D medical imaging, explainable AI, domain adaptation, and LLM-based clinical systems."
-  />
+  <title>Research &amp; Publications | Faisal Ahmed Sifat</title>
+  <meta name="description" content="Peer-reviewed publications by Faisal Ahmed Sifat in 3D medical computer vision, Vision Transformers, explainable AI, and clinical LLM frameworks, plus open-source segment-3d research software." />
   <link rel="canonical" href="https://faisalahmedsifat.github.io/research.html" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Faisal Ahmed Sifat" />
-  <meta property="og:title" content="Research | Faisal Ahmed Sifat" />
-  <meta
-    property="og:description"
-    content="Four peer-reviewed publications in medical AI, 3D vision, and domain-specific systems by Faisal Ahmed Sifat."
-  />
   <meta property="og:url" content="https://faisalahmedsifat.github.io/research.html" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Research | Faisal Ahmed Sifat" />
-  <meta
-    name="twitter:description"
-    content="Four peer-reviewed publications in medical AI, 3D vision, and domain-specific systems by Faisal Ahmed Sifat."
-  />
+  <meta property="og:title" content="Research &amp; Publications | Faisal Ahmed Sifat" />
+  <meta property="og:description" content="4 peer-reviewed papers (2 Q1 journals, 1st Author in Applied AI Letters), ORCID 0009-0003-8196-9103, and open-source 3D dental mesh segmentation software." />
+  <meta property="og:image" content="https://faisalahmedsifat.github.io/public/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://faisalahmedsifat.github.io/public/og.png" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Cormorant+Garamond:wght@300;400;600&family=DM+Sans:wght@400;500;700&display=swap"
-    rel="stylesheet"
-  />
-  <link rel="stylesheet" href="./style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "Unsupervised tooth segmentation from three dimensional scans of the dental arch using domain adaptation of synthetic data",
+        "datePublished": "2025",
+        "isPartOf": { "@type": "Periodical", "name": "International Journal of Medical Informatics" },
+        "sameAs": "https://doi.org/10.1016/j.ijmedinf.2024.105769",
+        "author": [
+          { "@type": "Person", "name": "Md Sahadul Hasan Arian" },
+          { "@type": "Person", "name": "Faisal Ahmed Sifat", "sameAs": "https://orcid.org/0009-0003-8196-9103" }
+        ]
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "Application of 3D neural networks and explainable AI to classify ICDAS detection system on mandibular molars",
+        "datePublished": "2025",
+        "isPartOf": { "@type": "Periodical", "name": "The Journal of Prosthetic Dentistry" },
+        "sameAs": "https://doi.org/10.1016/j.prosdent.2024.09.014",
+        "author": [
+          { "@type": "Person", "name": "Faisal Ahmed Sifat", "sameAs": "https://orcid.org/0009-0003-8196-9103" }
+        ]
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "An Application of 3D Vision Transformers and Explainable AI in Prosthetic Dentistry",
+        "datePublished": "2024",
+        "isPartOf": { "@type": "Periodical", "name": "Applied AI Letters" },
+        "sameAs": "https://doi.org/10.1002/ail2.101",
+        "author": [
+          { "@type": "Person", "name": "Faisal Ahmed Sifat", "sameAs": "https://orcid.org/0009-0003-8196-9103" }
+        ]
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "Dental Loop Chatbot: A Prototype Large Language Model Framework for Dentistry",
+        "datePublished": "2024",
+        "isPartOf": { "@type": "Periodical", "name": "Software" },
+        "sameAs": "https://doi.org/10.3390/software3040029",
+        "codeRepository": "https://github.com/faisalahmedsifat/Dental-Loop-Chatbot",
+        "author": [
+          { "@type": "Person", "name": "Faisal Ahmed Sifat", "sameAs": "https://orcid.org/0009-0003-8196-9103" }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
-<body class="page-shell">
-  <div class="pointer-events-none fixed inset-x-0 top-0 z-40 h-px bg-cyan-300/70 shadow-[0_0_18px_rgba(34,211,238,0.55)]"></div>
-
-  <header class="site-header">
-    <div class="shell flex items-center justify-between gap-3 py-4">
-      <a href="./index.html" class="font-serif text-2xl font-semibold tracking-tight text-white">FAS.</a>
-
-      <nav class="hidden items-center gap-6 md:flex">
-        <a class="nav-link" href="./index.html">Home</a>
-        <a class="nav-link nav-link-current" href="./research.html" aria-current="page">Research</a>
-        <a class="nav-link" href="./systems.html">Systems</a>
-        <a class="nav-link" href="./contact.html">CV / Contact</a>
+<body class="bg-paper text-ink antialiased selection:bg-blue-100 selection:text-ink">
+  <header class="sticky top-0 z-40 border-b border-border bg-paper/95 backdrop-blur">
+    <div class="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
+      <a href="/" class="font-display text-base font-bold tracking-tight text-ink hover:text-accent">Faisal Ahmed Sifat</a>
+      <nav aria-label="Primary" class="hidden items-center gap-7 text-sm font-medium text-ink-muted md:flex">
+        <a href="/research.html" class="font-semibold text-ink">Research</a>
+        <a href="/systems.html" class="hover:text-ink">Systems</a>
+        <a href="/writing.html" class="hover:text-ink">Writing</a>
+        <a href="/contact.html" class="hover:text-ink">Contact &amp; CV</a>
+        <a href="/public/faisal-ahmed-sifat-academic-cv.pdf" target="_blank" rel="noopener" class="rounded border border-ink bg-ink px-3.5 py-1.5 text-xs font-medium text-white hover:bg-slate-800">
+          Academic CV
+        </a>
       </nav>
-
-      <div class="hidden md:block">
-        <a class="button-secondary" href="./public/faisal-ahmed-sifat-cv.pdf" download>Academic CV</a>
+      <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation" aria-expanded="false" class="rounded border border-border-strong px-2.5 py-1.5 font-mono text-xs text-ink md:hidden">Menu</button>
+    </div>
+    <div id="mobile-menu" class="hidden border-t border-border bg-surface px-6 py-4 md:hidden">
+      <div class="flex flex-col gap-3 text-sm font-medium text-ink-muted">
+        <a href="/" class="hover:text-ink">Home</a>
+        <a href="/research.html" class="font-semibold text-ink">Research</a>
+        <a href="/systems.html" class="hover:text-ink">Systems</a>
+        <a href="/writing.html" class="hover:text-ink">Writing</a>
+        <a href="/contact.html" class="hover:text-ink">Contact &amp; CV</a>
       </div>
-
-      <details class="mobile-nav md:hidden" data-mobile-nav>
-        <summary class="button-secondary cursor-pointer list-none">Menu</summary>
-        <nav class="mobile-nav-panel panel">
-          <a class="nav-link" href="./index.html">Home</a>
-          <a class="nav-link nav-link-current" href="./research.html" aria-current="page">Research</a>
-          <a class="nav-link" href="./systems.html">Systems</a>
-          <a class="nav-link" href="./contact.html">CV / Contact</a>
-          <a class="button-secondary justify-center" href="./public/faisal-ahmed-sifat-cv.pdf" download>Academic CV</a>
-        </nav>
-      </details>
     </div>
   </header>
 
-  <main>
-    <section class="page-hero">
-      <div class="shell grid gap-8 lg:grid-cols-[minmax(0,1.2fr)_minmax(18rem,0.8fr)] lg:items-end">
-        <div class="space-y-5">
-          <p class="eyebrow reveal" data-reveal>Research</p>
-          <h1 class="section-title reveal" data-reveal>Publications and <span>academic work</span></h1>
-          <p class="body-copy max-w-3xl reveal delay-1" data-reveal>
-            My published research is in medical AI and 3D vision (4 papers, 2 in Q1 journals) through a collaboration between North South University and the University of Adelaide.
-            My core interests lie in distributed machine learning, edge computing, and AI systems — the infrastructure that makes ML workloads run reliably.
-          </p>
-        </div>
+  <main class="mx-auto max-w-5xl px-6 py-14">
+    <section class="border-b border-border pb-10">
+      <p class="font-mono text-xs uppercase tracking-wider text-accent">Academic Research</p>
+      <h1 class="mt-2 font-display text-3xl font-bold text-ink md:text-4xl">Publications &amp; Research Software</h1>
+      <p class="mt-4 max-w-3xl text-base text-ink-muted">
+        My applied machine learning research focuses on 3D medical geometry, explainable deep learning, synthetic-to-real domain adaptation, and reliable clinical AI systems. Published in collaboration with faculty at North South University, the University of Adelaide, and Flinders University.
+      </p>
+      <div class="mt-6 flex flex-wrap items-center gap-3">
+        <a href="/public/faisal-ahmed-sifat-academic-cv.pdf" target="_blank" rel="noopener" class="rounded bg-ink px-4 py-2 text-sm font-medium text-white hover:bg-slate-800">
+          Download Academic CV (PDF)
+        </a>
+        <a href="https://scholar.google.com/citations?user=P10g-OQAAAAJ&amp;hl=en" target="_blank" rel="noopener" class="rounded border border-border-strong bg-surface px-4 py-2 text-sm font-medium text-ink hover:border-ink">
+          Google Scholar
+        </a>
+        <a href="https://orcid.org/0009-0003-8196-9103" target="_blank" rel="noopener" class="rounded border border-border-strong bg-surface px-4 py-2 font-mono text-xs font-medium text-ink hover:border-ink">
+          ORCID: 0009-0003-8196-9103
+        </a>
+      </div>
+    </section>
 
-        <aside class="panel terminal-frame reveal delay-1 p-5 sm:p-6" data-reveal>
-          <div class="terminal-topbar">
-            <span class="status-dot"></span>
-            <span class="status-dot"></span>
-            <span class="status-dot"></span>
-            <p class="ml-auto font-mono text-[0.62rem] uppercase tracking-[0.22em] text-slate-500">Summary</p>
+    <!-- Publications List -->
+    <section class="border-b border-border py-12">
+      <h2 class="font-display text-2xl font-semibold text-ink">Peer-Reviewed Journal Articles (4)</h2>
+      <div class="mt-6 space-y-6">
+        <!-- Paper 1 -->
+        <article class="rounded-lg border border-border bg-surface p-6">
+          <div class="flex flex-wrap items-center gap-2 font-mono text-xs">
+            <span class="rounded bg-blue-50 px-2 py-0.5 font-semibold text-accent">Q1 Journal</span>
+            <span class="rounded border border-border px-2 py-0.5 text-ink-muted">2nd Author</span>
+            <span class="text-ink-subtle">2025 · International Journal of Medical Informatics (Elsevier)</span>
           </div>
-          <div class="mt-5 space-y-4 text-sm leading-7 text-slate-300">
-            <p><span class="text-cyan-300">4</span> peer-reviewed papers</p>
-            <p>NSU + University of Adelaide collaboration</p>
-            <p>Interested in graduate research in distributed ML and edge computing</p>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <section class="section-block">
-      <div class="shell">
-        <div class="max-w-3xl space-y-4 reveal" data-reveal>
-          <p class="eyebrow">Interests</p>
-          <h2 class="section-title">What I <span>work on</span></h2>
-        </div>
-        <div class="list-grid mt-10">
-          <article class="panel tactical-panel reveal p-5" data-reveal><p class="font-mono text-sm uppercase tracking-[0.16em] text-cyan-300">Distributed Machine Learning</p></article>
-          <article class="panel tactical-panel reveal delay-1 p-5" data-reveal><p class="font-mono text-sm uppercase tracking-[0.16em] text-cyan-300">Federated and Decentralized Learning</p></article>
-          <article class="panel tactical-panel reveal delay-2 p-5" data-reveal><p class="font-mono text-sm uppercase tracking-[0.16em] text-cyan-300">AI Systems</p></article>
-          <article class="panel tactical-panel reveal delay-3 p-5" data-reveal><p class="font-mono text-sm uppercase tracking-[0.16em] text-cyan-300">Edge and Cloud Computing</p></article>
-          <article class="panel tactical-panel reveal p-5" data-reveal><p class="font-mono text-sm uppercase tracking-[0.16em] text-cyan-300">Resource-Efficient AI</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-block border-y border-slate-900/80 bg-slate-950/60">
-      <div class="shell">
-        <div class="max-w-3xl space-y-4 reveal" data-reveal>
-          <p class="eyebrow">Publications</p>
-          <h2 class="section-title">Peer-reviewed <span>work</span></h2>
-        </div>
-        <div class="mt-10 grid gap-5">
-          <article class="panel publication-card reveal p-6 md:p-7" data-reveal>
-            <p class="pub-meta">2025 · International Journal of Medical Informatics · Q1 · IF 3.2</p>
-            <h3 class="mt-4 font-serif text-2xl leading-tight text-white sm:text-3xl">
-              Unsupervised tooth segmentation from three dimensional scans of the dental arch using domain adaptation of synthetic data
-            </h3>
-            <p class="mt-4 text-sm leading-7 text-slate-300">
-              PointNet++ domain adaptation work showing how synthetic-to-real transfer can enable 3D dental scan segmentation without labeled real-world data.
-            </p>
-            <a class="chip-link mt-5" href="https://doi.org/10.1016/j.ijmedinf.2024.105769" target="_blank" rel="noreferrer">Read Paper</a>
-          </article>
-          <article class="panel publication-card reveal delay-1 p-6 md:p-7" data-reveal>
-            <p class="pub-meta">2025 · Journal of Prosthetic Dentistry · Q1 · IF 4.1</p>
-            <h3 class="mt-4 font-serif text-2xl leading-tight text-white sm:text-3xl">
-              Application of 3D neural networks and explainable AI to classify ICDAS detection system on mandibular molars
-            </h3>
-            <p class="mt-4 text-sm leading-7 text-slate-300">
-              3D CNN-based classification combined with explainability to study caries detection on mandibular molar scans.
-            </p>
-            <a class="chip-link mt-5" href="https://doi.org/10.1016/j.prosdent.2024.09.014" target="_blank" rel="noreferrer">Read Paper</a>
-          </article>
-          <article class="panel publication-card reveal delay-2 p-6 md:p-7" data-reveal>
-            <p class="pub-meta">2024 · Applied AI Letters</p>
-            <h3 class="mt-4 font-serif text-2xl leading-tight text-white sm:text-3xl">
-              An application of 3D vision transformers and explainable AI in prosthetic dentistry
-            </h3>
-            <p class="mt-4 text-sm leading-7 text-slate-300">
-              Vision transformer work on 3D point cloud representations of dental prosthetics with explainability analysis.
-            </p>
-            <a class="chip-link mt-5" href="https://doi.org/10.1002/ail2.101" target="_blank" rel="noreferrer">Read Paper</a>
-          </article>
-          <article class="panel publication-card reveal delay-3 p-6 md:p-7" data-reveal>
-            <p class="pub-meta">2024 · Software</p>
-            <h3 class="mt-4 font-serif text-2xl leading-tight text-white sm:text-3xl">
-              Dental Loop Chatbot: A prototype large language model framework for dentistry
-            </h3>
-            <p class="mt-4 text-sm leading-7 text-slate-300">
-              RAG-oriented work for domain-specific clinical information retrieval and LLM-assisted decision support.
-            </p>
-            <a class="chip-link mt-5" href="https://doi.org/10.3390/software3040029" target="_blank" rel="noreferrer">Read Paper</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-block">
-      <div class="shell grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
-        <div class="space-y-5 reveal" data-reveal>
-          <p class="eyebrow">Research Experience</p>
-          <h2 class="section-title">Collaboration and <span>execution</span></h2>
-          <article class="panel p-6 md:p-7">
-            <p class="pub-meta">AI/ML Researcher · Jul 2024 — Jan 2025</p>
-            <h3 class="mt-4 font-serif text-3xl text-white">North South University × University of Adelaide</h3>
-            <ul class="info-list mt-5">
-              <li>Implemented PointNet++ domain adaptation for unsupervised segmentation of 3D intraoral CBCT scans.</li>
-              <li>Developed Vision Transformer pipelines for 3D point-cloud prosthetic classification with explainability.</li>
-              <li>Designed RAG-based clinical retrieval systems for domain-specific dental information access.</li>
-              <li>Worked across all four resulting publications with Adelaide collaborators.</li>
-            </ul>
-          </article>
-        </div>
-
-        <div class="space-y-5 reveal delay-1" data-reveal>
-          <p class="eyebrow">Education</p>
-          <h2 class="section-title">Academic <span>base</span></h2>
-          <article class="panel p-6 md:p-7">
-            <p class="pub-meta">B.Sc. in Computer Science and Engineering · Jan 2020 — Nov 2023</p>
-            <h3 class="mt-4 font-serif text-3xl text-white">North South University</h3>
-            <p class="mt-4 text-sm leading-7 text-slate-300">
-              Relevant coursework includes machine learning, operating systems, database systems, algorithms, probability and statistics, and pattern recognition.
-            </p>
-            <p class="mt-4 text-sm leading-7 text-slate-300">
-              Thesis / capstone focus: applied deep learning methods for medical image analysis under the supervision of Dr. Nabeel Mohammed.
-            </p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section-block border-t border-slate-900/80">
-      <div class="shell">
-        <div class="max-w-3xl space-y-4 reveal" data-reveal>
-          <p class="eyebrow">What's Next</p>
-          <h2 class="section-title">Graduate <span>research</span></h2>
-          <p class="body-copy">
-            I'm interested in graduate research on the systems side of machine learning — where network constraints,
-            compute limits, and coordination complexity are first-order design problems. Distributed ML, federated learning,
-            edge inference, and resource-aware model execution are the problems I want to work on.
+          <h3 class="mt-3 font-display text-xl font-semibold text-ink">
+            Unsupervised tooth segmentation from three dimensional scans of the dental arch using domain adaptation of synthetic data
+          </h3>
+          <p class="mt-2 text-sm text-ink-muted">
+            Addresses the scarcity of annotated 3D intraoral scans by training tooth segmentation pipelines on synthetically generated dental arch meshes and adapting representations to real clinical scans without manual target labels.
           </p>
+          <div class="mt-4 flex flex-wrap items-center gap-4 font-mono text-xs">
+            <a href="https://doi.org/10.1016/j.ijmedinf.2024.105769" target="_blank" rel="noopener" class="text-accent hover:underline">DOI: 10.1016/j.ijmedinf.2024.105769</a>
+            <button type="button" data-copy="@article{arian2025unsupervised,title={Unsupervised tooth segmentation from three dimensional scans of the dental arch using domain adaptation of synthetic data},author={Arian, Md Sahadul Hasan and Sifat, Faisal Ahmed and Ahmed, Saif and Mohammed, Nabeel and Farook, Taseef Hasan},journal={International Journal of Medical Informatics},volume={195},pages={105769},year={2025},doi={10.1016/j.ijmedinf.2024.105769}}" data-copied-label="BibTeX copied" class="text-ink-subtle hover:text-ink">
+              Copy BibTeX
+            </button>
+          </div>
+        </article>
+
+        <!-- Paper 2 -->
+        <article class="rounded-lg border border-border bg-surface p-6">
+          <div class="flex flex-wrap items-center gap-2 font-mono text-xs">
+            <span class="rounded bg-blue-50 px-2 py-0.5 font-semibold text-accent">Q1 Journal</span>
+            <span class="rounded border border-border px-2 py-0.5 text-ink-muted">4th Author</span>
+            <span class="text-ink-subtle">2025 · The Journal of Prosthetic Dentistry (Elsevier)</span>
+          </div>
+          <h3 class="mt-3 font-display text-xl font-semibold text-ink">
+            Application of 3D neural networks and explainable AI to classify ICDAS detection system on mandibular molars
+          </h3>
+          <p class="mt-2 text-sm text-ink-muted">
+            Evaluates 3D neural architectures paired with explainable attribution methods to classify International Caries Detection and Assessment System (ICDAS) stages directly on 3D mandibular molar scans.
+          </p>
+          <div class="mt-4 flex flex-wrap items-center gap-4 font-mono text-xs">
+            <a href="https://doi.org/10.1016/j.prosdent.2024.09.014" target="_blank" rel="noopener" class="text-accent hover:underline">DOI: 10.1016/j.prosdent.2024.09.014</a>
+            <button type="button" data-copy="@article{farook2025icdas,title={Application of 3D neural networks and explainable AI to classify ICDAS detection system on mandibular molars},author={Farook, Taseef Hasan and others and Sifat, Faisal Ahmed},journal={The Journal of Prosthetic Dentistry},year={2025},doi={10.1016/j.prosdent.2024.09.014}}" data-copied-label="BibTeX copied" class="text-ink-subtle hover:text-ink">
+              Copy BibTeX
+            </button>
+          </div>
+        </article>
+
+        <!-- Paper 3 (1st Author) -->
+        <article class="rounded-lg border-2 border-blue-200 bg-surface p-6">
+          <div class="flex flex-wrap items-center gap-2 font-mono text-xs">
+            <span class="rounded bg-ink px-2 py-0.5 font-semibold text-white">1st Author</span>
+            <span class="text-ink-subtle">2024 · Applied AI Letters (Wiley)</span>
+          </div>
+          <h3 class="mt-3 font-display text-xl font-semibold text-ink">
+            An Application of 3D Vision Transformers and Explainable AI in Prosthetic Dentistry
+          </h3>
+          <p class="mt-2 text-sm text-ink-muted">
+            Investigates 3D Vision Transformer architectures for automated dental prosthetic assessment, integrating explainability visualizations so clinicians can inspect anatomical regions driving each model prediction.
+          </p>
+          <div class="mt-4 flex flex-wrap items-center gap-4 font-mono text-xs">
+            <a href="https://doi.org/10.1002/ail2.101" target="_blank" rel="noopener" class="text-accent hover:underline">DOI: 10.1002/ail2.101</a>
+            <button type="button" data-copy="@article{sifat2024application,title={An Application of 3D Vision Transformers and Explainable AI in Prosthetic Dentistry},author={Sifat, Faisal Ahmed and others},journal={Applied AI Letters},year={2024},doi={10.1002/ail2.101}}" data-copied-label="BibTeX copied" class="text-ink-subtle hover:text-ink">
+              Copy BibTeX
+            </button>
+          </div>
+        </article>
+
+        <!-- Paper 4 -->
+        <article class="rounded-lg border border-border bg-surface p-6">
+          <div class="flex flex-wrap items-center gap-2 font-mono text-xs">
+            <span class="rounded border border-border px-2 py-0.5 text-ink-muted">2nd Author</span>
+            <span class="rounded bg-slate-100 px-2 py-0.5 text-ink-muted">Open Code</span>
+            <span class="text-ink-subtle">2024 · Software (MDPI)</span>
+          </div>
+          <h3 class="mt-3 font-display text-xl font-semibold text-ink">
+            Dental Loop Chatbot: A Prototype Large Language Model Framework for Dentistry
+          </h3>
+          <p class="mt-2 text-sm text-ink-muted">
+            Designs and releases an open-source prototype LLM framework tailored for dental question answering and structured clinical guidance workflows.
+          </p>
+          <div class="mt-4 flex flex-wrap items-center gap-4 font-mono text-xs">
+            <a href="https://doi.org/10.3390/software3040029" target="_blank" rel="noopener" class="text-accent hover:underline">DOI: 10.3390/software3040029</a>
+            <a href="https://github.com/faisalahmedsifat/Dental-Loop-Chatbot" target="_blank" rel="noopener" class="text-ink hover:underline">GitHub: Dental-Loop-Chatbot</a>
+            <button type="button" data-copy="@article{dentalLoop2024,title={Dental Loop Chatbot: A Prototype Large Language Model Framework for Dentistry},author={Sifat, Faisal Ahmed and others},journal={Software},volume={3},number={4},pages={451--465},year={2024},doi={10.3390/software3040029}}" data-copied-label="BibTeX copied" class="text-ink-subtle hover:text-ink">
+              Copy BibTeX
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Research Software: segment-3d -->
+    <section class="py-12">
+      <p class="font-mono text-xs uppercase tracking-wider text-accent">Open-Source Research Tooling</p>
+      <h2 class="mt-1 font-display text-2xl font-semibold text-ink">segment-3d: 3D Dental Mesh Segmentation Pipeline</h2>
+      <div class="mt-6 grid gap-8 rounded-lg border border-border bg-surface p-6 md:grid-cols-12 md:items-center">
+        <div class="md:col-span-5">
+          <img src="/public/images/segment3d-preview.jpg" alt="segment-3d VTK mesh rendering and segmentation preview" width="1200" height="750" class="w-full rounded border border-border object-cover" />
         </div>
-        <div class="mt-8 reveal delay-1" data-reveal>
-          <a class="button-primary" href="./public/faisal-ahmed-sifat-cv.pdf" download>Download Academic CV</a>
+        <div class="md:col-span-7">
+          <p class="text-sm leading-relaxed text-ink-muted">
+            Built to accelerate 3D dental dataset curation and anatomical region extraction. <code>segment-3d</code> renders 3D intraoral meshes in VTK, captures multi-view 2D segmentation masks with Segment Anything (SAM), projects masks back onto 3D surface geometry via KD-tree raycasting, and exports isolated structures as clean STL meshes.
+          </p>
+          <ul class="mt-4 space-y-1.5 font-mono text-xs text-ink-subtle">
+            <li>Stack: Python, VTK, Segment Anything (SAM), SciPy KD-Tree, NumPy</li>
+            <li>Maintenance: MIT licensed, automated pytest smoke suite &amp; GitHub Actions CI</li>
+          </ul>
+          <div class="mt-5">
+            <a href="https://github.com/faisalahmedsifat/segment-3d" target="_blank" rel="noopener" class="inline-flex items-center rounded bg-ink px-4 py-2 text-xs font-medium text-white hover:bg-slate-800">
+              View segment-3d on GitHub
+            </a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="shell flex flex-col gap-2 text-xs uppercase tracking-[0.16em] text-slate-500 sm:flex-row sm:items-center sm:justify-between">
-      <p>&copy; 2026 Faisal Ahmed Sifat</p>
-      <p>Static HTML · Tailwind CLI</p>
+  <footer class="border-t border-border bg-surface">
+    <div class="mx-auto flex max-w-5xl flex-col justify-between gap-4 px-6 py-8 text-xs text-ink-subtle md:flex-row md:items-center">
+      <p>&copy; 2026 Faisal Ahmed Sifat · Dhaka, Bangladesh</p>
+      <div class="flex flex-wrap items-center gap-5 font-mono">
+        <a href="mailto:faisalahmed531@gmail.com" class="hover:text-ink">Email</a>
+        <a href="https://github.com/faisalahmedsifat" target="_blank" rel="noopener" class="hover:text-ink">GitHub</a>
+        <a href="https://linkedin.com/in/faisalahmedsifat" target="_blank" rel="noopener" class="hover:text-ink">LinkedIn</a>
+        <a href="https://scholar.google.com/citations?user=P10g-OQAAAAJ&amp;hl=en" target="_blank" rel="noopener" class="hover:text-ink">Scholar</a>
+        <a href="https://orcid.org/0009-0003-8196-9103" target="_blank" rel="noopener" class="hover:text-ink">ORCID</a>
+        <a href="https://x.com/xyph3r__" target="_blank" rel="noopener" class="hover:text-ink">X</a>
+        <a href="/llms.txt" class="hover:text-ink">llms.txt</a>
+      </div>
     </div>
   </footer>
 
-  <script src="./app.js"></script>
+  <script src="/app.js" defer></script>
 </body>
 </html>

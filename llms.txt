@@ -1,0 +1,43 @@
+# Faisal Ahmed Sifat
+
+> AI Systems Engineer, Applied ML Researcher, and Technical Founder based in Dhaka, Bangladesh (UTC+6, EU/US overlap). Building Flexx.dev (MCP agent infrastructure) and co-founding Tensorify.io (visual backend compiler), with 4 peer-reviewed publications in 3D medical AI.
+
+## Current Status (December 2026)
+- Independent technical founder and engineer building Flexx.dev (solo-built) and Tensorify.io (co-founded).
+- Open to remote senior software engineering and AI systems contracts, 2027 graduate research collaborations (Europe/Germany M.Sc. / PhD), and pre-seed investor or user conversations.
+- Prior industry roles: Software Engineer (Contract) at All Generation Tech (Feb 2026 - Jul 2026), AI & Full-Stack Engineer at Scaledex (Feb 2025 - Oct 2025).
+- Education: B.Sc. in Computer Science and Engineering, North South University (2020 - 2023).
+
+## Flagship Products
+- [Flexx.dev](https://flexx.dev): Solo-built remote MCP agent infrastructure. Live in the Official MCP Registry (`dev.flexx/flexx`, v1.0.1, `https://relay.flexx.dev/v1/mcp`). Ships Desktop + CLI (`v0.18.0`, Go binary + TypeScript/Next.js monorepo, Drizzle/Postgres, Cloudflare R2) with remote machine relay, Globally Persisted Graph Memory, immutable Versioned Artifacts, portable agent skills, and external MCP connectors.
+- [Tensorify.io](https://tensorify.io): Co-founded visual workflow automation platform and AI backend compiler. Compiles visual graphs to Python backends with distributed Redis/BullMQ and Redis Streams execution, k3s/gVisor sandboxing, MCP server generation, and 103 first-party plugins.
+
+## Peer-Reviewed Publications (4 Papers, 2 Q1 Journals)
+1. **1st Author (2024)**: *An Application of 3D Vision Transformers and Explainable AI in Prosthetic Dentistry*, Applied AI Letters (Wiley). DOI: https://doi.org/10.1002/ail2.101
+2. **2nd Author (2025, Q1)**: *Unsupervised tooth segmentation from three dimensional scans of the dental arch using domain adaptation of synthetic data*, International Journal of Medical Informatics. DOI: https://doi.org/10.1016/j.ijmedinf.2024.105769
+3. **4th Author (2025, Q1)**: *Application of 3D neural networks and explainable AI to classify ICDAS detection system on mandibular molars*, The Journal of Prosthetic Dentistry. DOI: https://doi.org/10.1016/j.prosdent.2024.09.014
+4. **2nd Author (2024)**: *Dental Loop Chatbot: A Prototype Large Language Model Framework for Dentistry*, Software (MDPI). DOI: https://doi.org/10.3390/software3040029 | Code: https://github.com/faisalahmedsifat/Dental-Loop-Chatbot
+
+## Selected Open Source & Research Software
+- [segment-3d](https://github.com/faisalahmedsifat/segment-3d): Interactive 3D dental mesh segmentation pipeline using VTK, SAM 2D masks, and KD-tree raycasting with STL export.
+- [Dental-Loop-Chatbot](https://github.com/faisalahmedsifat/Dental-Loop-Chatbot): Open-source LLM prototype framework for dentistry accompanying the MDPI Software paper.
+- [nodebind11](https://github.com/faisalahmedsifat/nodebind11): C++ and Node.js native bindings tooling.
+- [faultline](https://github.com/faisalahmedsifat/faultline) and [reactor](https://github.com/faisalahmedsifat/reactor): Systems reliability and event-driven primitives.
+- [@xyph3r npm tools](https://github.com/faisalahmedsifat): Developer CLI utilities including `envman` and `dictator`.
+
+## Site Pages & Downloads
+- Home: https://faisalahmedsifat.github.io/
+- Research & Publications: https://faisalahmedsifat.github.io/research.html
+- Systems & Flagship Products: https://faisalahmedsifat.github.io/systems.html
+- Technical Writing: https://faisalahmedsifat.github.io/writing.html
+- Contact & CVs: https://faisalahmedsifat.github.io/contact.html
+- 1-Page SWE CV (PDF): https://faisalahmedsifat.github.io/public/faisal-ahmed-sifat-swe-cv.pdf
+- 2-Page Academic CV (PDF): https://faisalahmedsifat.github.io/public/faisal-ahmed-sifat-academic-cv.pdf
+
+## Canonical Profiles
+- Email: faisalahmed531@gmail.com
+- GitHub: https://github.com/faisalahmedsifat
+- LinkedIn: https://linkedin.com/in/faisalahmedsifat
+- Google Scholar: https://scholar.google.com/citations?user=P10g-OQAAAAJ&hl=en
+- ORCID: https://orcid.org/0009-0003-8196-9103
+- X: https://x.com/xyph3r__
