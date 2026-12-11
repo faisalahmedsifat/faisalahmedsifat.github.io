@@ -31,8 +31,8 @@
 - Systems & Flagship Products: https://faisalahmedsifat.github.io/systems.html
 - Technical Writing: https://faisalahmedsifat.github.io/writing.html
 - Contact & CVs: https://faisalahmedsifat.github.io/contact.html
-- 1-Page SWE CV (PDF): https://faisalahmedsifat.github.io/public/faisal-ahmed-sifat-swe-cv.pdf
-- 2-Page Academic CV (PDF): https://faisalahmedsifat.github.io/public/faisal-ahmed-sifat-academic-cv.pdf
+- 1-Page SWE CV (PDF): https://artifacts.flexx.dev/a/40dd25fc-c683-4c30-89f0-e2a712566a30
+- 2-Page Academic CV (PDF): https://artifacts.flexx.dev/a/713e38b0-ed3c-4b3d-902a-5c5b6df3a077
 
 ## Canonical Profiles
 - Email: faisalahmed531@gmail.com
